@@ -23,11 +23,13 @@ It can:
 and with that, it come with his own List and Vector system.
 all this was done using pure C, and I'm still working on it. so if through those example or you own usage you'll see anything that's not in the todo list, please report it.
 
+I won't provide Retro Engine Sources for now. it's useless to ask me to. but if you want to know how some part are working, you still can ask.
+
 ##Compilation requirement
 you will need CMake 2.6.0 or greater, SDL (used for the window and event system). my usage of CMake is still a bit odd, you won't have any problem with linux or window but with OS X you will need to have a static version.
 
 ##Compilation process
-Run CMake as usual, if it's not installed, put SDL where the CMake tell you and everything should work.
+Run CMake as usual, if it's not installed, put SDL and Retro Engine where the CMake tell you and everything should work.
 
 ##Todo
 
